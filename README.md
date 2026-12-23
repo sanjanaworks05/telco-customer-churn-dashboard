@@ -2,7 +2,7 @@
 
 An end-to-end customer churn analytics project analyzing **7,043 telecom customer records** to quantify monthly recurring revenue (MRR) at risk, isolate high-churn segments, and deliver targeted retention recommendations for executive stakeholders (CEO / CMO).
 
-![Telco Customer Churn Executive Dashboard](dashboard_preview.png)
+
 
 ---
 
