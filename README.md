@@ -97,4 +97,15 @@ Built **five reconciled Pivot Tables** and cross-checked every metric against SQ
 
 1. **Prioritize High-ARPU Month-to-Month Conversion (CMO / Sales):** Launch targeted annual-contract upgrade incentives (e.g., 1–2 months discounted or loyalty perks) exclusively for **>$70/month, month-to-month** customers to protect the **$96.5K/month** high-value segment.
 2. **Overhaul First-90-Day Onboarding (Customer Success):** Because churn peaks at **52.94% in months 0–6**, implement automated onboarding check-ins, proactive usage nudges, and milestone offers before month 6.
-3. **Bundle Sticky Add-Ons at Point of Sale (Product / Pricing):** Offer **Tech Support** and **Online Security** as a complimentary 3-month trial or low-cost starter bundle for new
+3. **Bundle Sticky Add-Ons at Point of Sale (Product / Pricing):** Offer **Tech Support** and **Online Security** as a complimentary 3-month trial or low-cost starter bundle for new internet subscribers, targeting the **~27 percentage-point churn drop** observed among enrolled customers.
+4. **Drive Auto-Pay Migration (Operations / Billing):** Incentivize **Electronic Check** users (45.29% churn) to switch to **Automatic Credit Card or Bank Transfer** (~15–17% churn) with a one-time $10–$15 bill credit to reduce passive/billing-friction churn.
+
+---
+
+## Repository Structure
+
+```text
+├── README.md                  # Project documentation & executive summary
+├── dashboard_preview.png      # Screenshot of the finished Google Sheets Dashboard
+├── data/                      # Cleaned dataset / SQL outputs
+└── sql/                       # Data cleaning & KPI verification queries
